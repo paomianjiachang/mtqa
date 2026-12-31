@@ -7,14 +7,17 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-# Only the three reviewed README diagrams are public. Keep all other media out.
+# Only reviewed diagrams for the two READMEs are public. Keep all other media out.
 DIAGRAMS = {
     "docs/figures/architecture.svg": "957a13506625f019bba34df35df7a76a4dc5366b9d3491563f26675cf5510491",
     "docs/figures/demo.svg": "9e2e50082376bdcfb1b0253c0f6fe3fe59abb7e6f29605eced44ff1beba26b4a",
     "docs/figures/scores.svg": "4bb470ce08aa8b4f5437d2cc22a1d265e98046274d3f39115bd8d0b1c995216b",
+    "docs/figures/architecture.en.svg": "1a378f97ac68365a6787ef44e91b686c3e48003e5c2260523eb14fb17eb9a116",
+    "docs/figures/demo.en.svg": "b2cf9327a54ed57e77e1a18cbc5ff87a6e4ee95f2278f144a8d5ae3a84124d16",
+    "docs/figures/scores.en.svg": "21eb8cce17ca57f503bd930646bb2d465833df50cde723c49bb91c15e8ad099a",
 }
 ALLOW = re.compile(
-    r"(?:\.gitignore|\.gitattributes|README\.md|requirements\.txt|pyproject\.toml|"
+    r"(?:\.gitignore|\.gitattributes|README(?:\.en)?\.md|requirements\.txt|pyproject\.toml|"
     r"\.github/workflows/[\w-]+\.ya?ml|docs/[\w-]+\.md|(?:scripts|tableqa|tests)/[\w-]+\.py)"
 )
 BLOCK = {
