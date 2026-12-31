@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="354" viewBox="0 0 1200 354" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <title id="title">Offline demo · From cells to a difference</title>
+  <desc id="desc">In a synthetic table, sales rose from 124 to 163 units. Both the answer, 39, and the two-column header pass format validation.</desc>
+  <rect x="0" y="0" width="1200" height="354" rx="20" fill="#f2f6f9"/>
+  <rect x="0" y="0" width="1200" height="78" rx="18" fill="#122e46"/>
+  <rect x="0" y="46" width="1200" height="32" rx="0" fill="#122e46"/>
+  <text x="32" y="49" fill="#f5fbff" font-size="27" font-weight="700" text-anchor="start">How much did unit sales rise from period 1 to period 2?</text>
+  <text x="1164" y="49" fill="#8ce8d6" font-size="21" font-weight="500" text-anchor="end" font-family="Consolas, Menlo, monospace">python -m tableqa demo</text>
+  <text x="36" y="124" fill="#466079" font-size="21" font-weight="650" text-anchor="start">01   Locate the cells</text>
+  <rect x="36" y="150" width="338" height="128" rx="11" fill="white" stroke="#d5e0e8" stroke-width="1.5"/>
+  <rect x="37" y="151" width="336" height="46" rx="9" fill="#dfe8f1"/>
+  <rect x="37" y="173" width="336" height="26" rx="0" fill="#dfe8f1"/>
+  <path d="M205 150V278" fill="none" stroke="#cbd9e4" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="120" y="183" fill="#132e44" font-size="20" font-weight="650" text-anchor="middle">Period 1</text>
+  <text x="290" y="183" fill="#132e44" font-size="20" font-weight="650" text-anchor="middle">Period 2</text>
+  <rect x="52" y="210" width="136" height="54" rx="7" fill="#e0edfc"/>
+  <text x="120" y="246" fill="#1c5b9f" font-size="30" font-weight="700" text-anchor="middle">124</text>
+  <text x="120" y="311" fill="#1c5b9f" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1:0</text>
+  <rect x="222" y="210" width="136" height="54" rx="7" fill="#d6f2ec"/>
+  <text x="290" y="246" fill="#007465" font-size="30" font-weight="700" text-anchor="middle">163</text>
+  <text x="290" y="311" fill="#007465" font-size="21" font-weight="700" text-anchor="middle" font-family="Consolas, Menlo, monospace">1:1</text>
+  <path d="M398 220L436 220m-7 -6l7 6 -7 6" fill="none" stroke="#7793a9" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="463" y="124" fill="#466079" font-size="21" font-weight="650" text-anchor="start">02   Run the query</text>
+  <rect x="463" y="150" width="372" height="128" rx="11" fill="#fff" stroke="#d5e0e8" stroke-width="1.5"/>
+  <text x="490" y="192" fill="#007465" font-size="27" font-weight="650" text-anchor="start" font-family="Consolas, Menlo, monospace">1:1</text>
+  <text x="562" y="192" fill="#466079" font-size="26" font-weight="500" text-anchor="start">−</text>
+  <text x="615" y="192" fill="#1c5b9f" font-size="27" font-weight="650" text-anchor="start" font-family="Consolas, Menlo, monospace">1:0</text>
+  <text x="490" y="252" fill="#007465" font-size="33" font-weight="700" text-anchor="start" font-family="Consolas, Menlo, monospace">163</text>
+  <text x="562" y="252" fill="#466079" font-size="27" font-weight="500" text-anchor="start">−</text>
+  <text x="615" y="252" fill="#1c5b9f" font-size="33" font-weight="700" text-anchor="start" font-family="Consolas, Menlo, monospace">124</text>
+  <text x="704" y="252" fill="#132e44" font-size="33" font-weight="700" text-anchor="start" font-family="Consolas, Menlo, monospace">= 39</text>
+  <text x="463" y="311" fill="#466079" font-size="19" font-weight="500" text-anchor="start">Subtract period 1 from period 2.</text>
+  <path d="M857 220L894 220m-7 -6l7 6 -7 6" fill="none" stroke="#7793a9" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="923" y="124" fill="#466079" font-size="21" font-weight="650" text-anchor="start">03   Validate</text>
+  <rect x="922" y="150" width="242" height="128" rx="11" fill="#006657"/>
+  <text x="1043" y="214" fill="white" font-size="56" font-weight="700" text-anchor="middle">39</text>
+  <path d="M973 245l6 6 10-12" fill="none" stroke="#9df1dc" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="1001" y="253" fill="#eefefa" font-size="21" font-weight="650" text-anchor="start">Passed</text>
+  <text x="1043" y="311" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">Number and header format</text>
+</svg>
