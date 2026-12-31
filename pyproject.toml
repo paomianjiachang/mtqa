@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mtqa-replay"
+version = "1.0.0"
+description = "Offline, evidence-based replay of a multimodal table QA competition"
+readme = "README.md"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[project.optional-dependencies]
+vision = ["Pillow>=11,<13", "PyMuPDF>=1.24,<3", "opencv-python>=4.10,<5", "requests>=2.32,<3"]
+ocr = ["rapidocr-onnxruntime>=1.2.3,<2"]
+
+[tool.setuptools]
+packages = ["tableqa"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.ruff]
+target-version = "py311"
