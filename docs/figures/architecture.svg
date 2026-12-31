@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="654" viewBox="0 0 1200 654" role="img" aria-labelledby="title desc" font-family="Segoe UI, Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+  <title id="title">两条执行路径 · 视觉实验与离线回放</title>
+  <desc id="desc">视觉实验从原始文档生成新候选，发送请求需要显式授权。历史回放分别复算词框、复用候选、读取历史成绩，重建前三轮后筛选第四轮并校验导出，最后才对比原件。</desc>
+  <rect x="0" y="0" width="1200" height="654" rx="20" fill="#f4f7fa"/>
+  <rect x="30" y="27" width="40" height="38" rx="9" fill="#1c5b9f"/>
+  <text x="50" y="54" fill="white" font-size="22" font-weight="700" text-anchor="middle">A</text>
+  <text x="86" y="54" fill="#132e44" font-size="25" font-weight="700" text-anchor="start">从原表生成候选</text>
+  <text x="1168" y="54" fill="#466079" font-size="20" font-weight="500" text-anchor="end">独立实验  /  默认预览，显式启用后才发送请求</text>
+  <rect x="30" y="83" width="215" height="94" rx="13" fill="#fff" stroke="#d5e0e8" stroke-width="1.5"/>
+  <text x="137.5" y="119" fill="#132e44" font-size="22" font-weight="700" text-anchor="middle">原始素材</text>
+  <text x="137.5" y="153" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">PDF · 图片 · 题目</text>
+  <rect x="289" y="83" width="252" height="94" rx="13" fill="#eef5fc" stroke="#b8d3f1" stroke-width="1.5"/>
+  <text x="415" y="119" fill="#1c5b9f" font-size="22" font-weight="700" text-anchor="middle">页面解析</text>
+  <text x="415" y="153" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">文字层 · 可选 OCR · 框线</text>
+  <rect x="585" y="83" width="260" height="94" rx="13" fill="#eef5fc" stroke="#b8d3f1" stroke-width="1.5"/>
+  <text x="715" y="119" fill="#1c5b9f" font-size="22" font-weight="700" text-anchor="middle">单题请求</text>
+  <text x="715" y="153" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">题型改写 · 全图与局部</text>
+  <rect x="889" y="83" width="281" height="94" rx="13" fill="#fff" stroke="#d5e0e8" stroke-width="1.5"/>
+  <text x="1029.5" y="119" fill="#132e44" font-size="22" font-weight="700" text-anchor="middle">候选缓存</text>
+  <text x="1029.5" y="153" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">Qwen4-Max · 定位依据</text>
+  <path d="M253 130L281 130m-7 -6l7 6 -7 6" fill="none" stroke="#1c5b9f" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M549 130L577 130m-7 -6l7 6 -7 6" fill="none" stroke="#1c5b9f" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M853 130L881 130m-7 -6l7 6 -7 6" fill="none" stroke="#1c5b9f" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M30 208H1170" fill="none" stroke="#d5e0e8" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="30" y="233" width="40" height="38" rx="9" fill="#007465"/>
+  <text x="50" y="260" fill="white" font-size="22" font-weight="700" text-anchor="middle">B</text>
+  <text x="86" y="260" fill="#132e44" font-size="25" font-weight="700" text-anchor="start">重建比赛时的裁决</text>
+  <text x="1168" y="260" fill="#466079" font-size="20" font-weight="500" text-anchor="end">离线回放  /  冻结输入，逐轮核对答案指纹</text>
+  <rect x="30" y="291" width="252" height="94" rx="13" fill="#fff" stroke="#d5e0e8" stroke-width="1.5"/>
+  <text x="156" y="327" fill="#132e44" font-size="22" font-weight="700" text-anchor="middle">归档词框与算式</text>
+  <text x="156" y="361" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">PDF / OCR · 302 题</text>
+  <rect x="30" y="407" width="252" height="94" rx="13" fill="#fff" stroke="#d5e0e8" stroke-width="1.5"/>
+  <text x="156" y="443" fill="#132e44" font-size="22" font-weight="700" text-anchor="middle">历史候选与证据</text>
+  <text x="156" y="477" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">单题 · 分组 · 高清重读</text>
+  <rect x="30" y="523" width="252" height="94" rx="13" fill="#fff" stroke="#d5e0e8" stroke-width="1.5"/>
+  <text x="156" y="559" fill="#132e44" font-size="22" font-weight="700" text-anchor="middle">历史提交记录</text>
+  <text x="156" y="593" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">15 份答案及对应成绩</text>
+  <rect x="338" y="291" width="235" height="94" rx="13" fill="#e3f6f1" stroke="#a2d9ce" stroke-width="1.5"/>
+  <text x="455.5" y="327" fill="#007465" font-size="22" font-weight="700" text-anchor="middle">双重复算</text>
+  <text x="455.5" y="361" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">十进制 + 有理数</text>
+  <rect x="338" y="407" width="235" height="94" rx="13" fill="#e3f6f1" stroke="#a2d9ce" stroke-width="1.5"/>
+  <text x="455.5" y="443" fill="#007465" font-size="22" font-weight="700" text-anchor="middle">重建 R1 – R3</text>
+  <text x="455.5" y="477" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">分别对照同一基线</text>
+  <rect x="628" y="407" width="236" height="94" rx="13" fill="#e3f6f1" stroke="#a2d9ce" stroke-width="1.5"/>
+  <text x="746" y="443" fill="#007465" font-size="22" font-weight="700" text-anchor="middle">第四轮筛选</text>
+  <text x="746" y="477" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">18 份观测 · 稳定性</text>
+  <rect x="922" y="407" width="248" height="94" rx="13" fill="#e3f6f1" stroke="#a2d9ce" stroke-width="1.5"/>
+  <text x="1046" y="443" fill="#007465" font-size="22" font-weight="700" text-anchor="middle">逐题校验与导出</text>
+  <text x="1046" y="477" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">XLSX · JSON · HTML</text>
+  <rect x="922" y="523" width="248" height="94" rx="13" fill="#fff" stroke="#d5e0e8" stroke-width="1.5"/>
+  <text x="1046" y="559" fill="#132e44" font-size="22" font-weight="700" text-anchor="middle">对照提交原件</text>
+  <text x="1046" y="593" fill="#466079" font-size="19" font-weight="500" text-anchor="middle">导出后逐行比对</text>
+  <path d="M290 338L329 338m-7 -6l7 6 -7 6" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M290 454L329 454m-7 -6l7 6 -7 6" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M581 454L620 454m-7 -6l7 6 -7 6" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M872 454L911 454m-7 -6l7 6 -7 6" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M456 385V395" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M456 393L456 404m-6 -7l6 7 6 -7" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M573 338H735Q746 338 746 349V384" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M746 384L746 404m-6 -7l6 7 6 -7" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M282 570H735Q746 570 746 559V525" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M746 525V505m-6 7 6-7 6 7" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M456 570V505m-6 7 6-7 6 7" fill="none" stroke="#007465" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="456" cy="570" r="4" fill="#007465" stroke="none" stroke-width="2"/>
+  <text x="473" y="546" fill="#007465" font-size="19" font-weight="600" text-anchor="start">82.6 分基线</text>
+  <text x="659" y="319" fill="#007465" font-size="19" font-weight="600" text-anchor="middle">约束数值修改</text>
+  <path d="M1046 501V519m-6 -7 6 7 6 -7" fill="none" stroke="#466079" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
