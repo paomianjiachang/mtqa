@@ -1,6 +1,6 @@
 # MTQA · Multimodal Table Question Answering
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Latest release](https://github.com/paomianjiachang/mtqa/releases/latest) · [Changelog](CHANGELOG.en.md) · [Contributing](CONTRIBUTING.en.md) · [MIT](LICENSE)
 
 [![Offline tests](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml) · **Python 3.11–3.13** · [Demo](#demo) · [Architecture](#architecture) · [Results](#competition-results) · [Reproduction](#testing-and-reproduction)
 
@@ -130,6 +130,8 @@ python -m tableqa replay --out runs/replay
 
 ## Data and publication
 
-This repository contains code, synthetic examples, tests, and documentation. The competition files, model responses, evidence reports, and submission workbooks remain private. Permission to redistribute the dataset has not been confirmed. The author has not selected a code license.
+The code and accompanying documentation are available under the [MIT License](LICENSE). You can [open an issue](https://github.com/paomianjiachang/mtqa/issues) with a synthetic example or follow the [contribution guide](CONTRIBUTING.en.md) to submit a pull request.
+
+Competition files, model responses, evidence reports, and submission workbooks stay private. The project license grants no right to redistribute competition data. Third-party dependencies retain their own licenses.
 
 Before publishing changes, stage the intended files, run `python scripts/check_public.py`, and inspect `git diff --cached`. The check allows only the reviewed Chinese and English diagrams. If you replace a diagram, update its SHA-256 digest after reviewing it.

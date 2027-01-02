@@ -1,6 +1,6 @@
 # MTQA · 多模态表格问答
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [正式版](https://github.com/paomianjiachang/mtqa/releases/latest) · [更新日志](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [MIT](LICENSE)
 
 [![Offline tests](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml)　**Python 3.11–3.13**　·　[运行示例](#效果展示)　·　[系统架构](#系统架构)　·　[比赛复盘](docs/RETROSPECTIVE.md)　·　[复现指南](docs/REPRODUCE.md)　·　[优化思路](docs/OPTIMIZATION.md)
 
@@ -128,6 +128,8 @@ python -m tableqa replay --out runs/replay
 
 ## 数据与发布边界
 
-公开内容包括源码、合成示例、测试和技术文档。原始赛题、模型回答、带原表证据的报告与提交工作簿由持有人在本地保管。比赛数据的公开再分发许可尚未确认，代码许可由作者另行决定。
+项目源码和随附文档采用 [MIT 许可证](LICENSE)。欢迎通过 [Issue](https://github.com/paomianjiachang/mtqa/issues) 提交合成用例或按[贡献指南](CONTRIBUTING.md)发起 Pull Request。
+
+原始赛题、模型回答、带原表证据的报告与提交工作簿由持有人在本地保管。项目许可证不授予比赛数据的再分发权。第三方依赖各自适用其原有许可。
 
 如需提交变更，请在暂存后运行 `python scripts/check_public.py`，再人工核对 `git diff --cached`。发布检查只允许已登记的中英文文档插图，替换时需要同步更新对应的 SHA-256。

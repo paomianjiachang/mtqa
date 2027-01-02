@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,8 +7,15 @@ name = "mtqa-replay"
 version = "1.0.0"
 description = "Offline, evidence-based replay of a multimodal table QA competition"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dynamic = ["dependencies"]
+
+[project.urls]
+Repository = "https://github.com/paomianjiachang/mtqa"
+Issues = "https://github.com/paomianjiachang/mtqa/issues"
+Changelog = "https://github.com/paomianjiachang/mtqa/blob/main/CHANGELOG.en.md"
 
 [project.optional-dependencies]
 vision = ["Pillow>=11,<13", "PyMuPDF>=1.24,<3", "opencv-python>=4.10,<5", "requests>=2.32,<3"]
