@@ -2,7 +2,7 @@
 
 **简体中文** · [English](README.en.md)
 
-[![Offline tests](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml)　**Python 3.11–3.13**　·　[运行示例](#效果展示)　·　[系统架构](#系统架构)　·　[比赛复盘](docs/RETROSPECTIVE.md)　·　[复现指南](docs/REPRODUCE.md)
+[![Offline tests](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml)　**Python 3.11–3.13**　·　[运行示例](#效果展示)　·　[系统架构](#系统架构)　·　[比赛复盘](docs/RETROSPECTIVE.md)　·　[复现指南](docs/REPRODUCE.md)　·　[优化思路](docs/OPTIMIZATION.md)
 
 当两个模型回答互相矛盾时，**什么证据足以支持改答案？** MTQA 把表格问答拆成定位、取值、计算和裁决四步。遇到争议，可以沿着算式查回原表，也可以查看哪一轮改过答案、后来为什么撤回。
 

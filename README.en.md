@@ -4,6 +4,8 @@
 
 [![Offline tests](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/paomianjiachang/mtqa/actions/workflows/tests.yml) · **Python 3.11–3.13** · [Demo](#demo) · [Architecture](#architecture) · [Results](#competition-results) · [Reproduction](#testing-and-reproduction)
 
+[Competition retrospective](docs/RETROSPECTIVE.en.md) · [Reproduction guide](docs/REPRODUCE.en.md) · [Experiment plan](docs/OPTIMIZATION.en.md)
+
 **When two answers disagree, what evidence justifies a change?** MTQA locates cells in PDFs and images, extracts values, checks calculations, and records how it chose each answer. For numerical questions, you can trace a calculation back to the source cells. For disputed answers, you can see which edits survived review.
 
 In the [Tianchi table QA competition](https://tianchi.aliyun.com/competition/entrance/532510/information), the final submission changed just **12 of 908 answers** and scored **83.5**, up from a baseline of 82.6.
@@ -59,7 +61,7 @@ The [demo](tableqa/demo.py) uses zero-based `row:numeric_index` coordinates. For
 
 **2. Validate the full grid and the requested region separately.** A question may ask for headers alone while still requiring the full table dimensions. The validator expands merged cells into occupied positions, rejects invalid spans, overlaps, and out-of-bounds cells, and checks for gaps when the task requests the whole table. Each round covered 39 structure questions and 55 cross-question checks.
 
-**3. Require evidence before replacing a baseline answer.** The final policy compares 15 earlier submissions and three reconstructed rounds. Most replacements need at least two supporting signals, a consistent advantage across 12 parameter settings, and support across 10 sensitivity checks. Primary-language questions use a separate threshold. Numeric replacements must also agree with calculation evidence. [Selection rules and limitations, in Chinese](docs/RETROSPECTIVE.md)
+**3. Require evidence before replacing a baseline answer.** The final policy compares 15 earlier submissions and three reconstructed rounds. Most replacements need at least two supporting signals, a consistent advantage across 12 parameter settings, and support across 10 sensitivity checks. Primary-language questions use a separate threshold. Numeric replacements must also agree with calculation evidence. [Selection rules and limitations](docs/RETROSPECTIVE.en.md#4-how-r4-selected-edits)
 
 ## Competition results
 
@@ -77,7 +79,7 @@ The earliest archived run scored **68.1**. The table compares selected later sub
 
 **Why keep only 12 edits?** Round 3 changed 68 answers and finished 0.3 points below the baseline. Round 4 rolled back 56 of those edits, retaining five primary-language answers, three leftmost or rightmost headers, two text answers, one multi-field answer, and one number. The score rose by 1.2 points over round 3. Aggregate scores cannot identify which individual edits were correct.
 
-**How reliable is agreement with the calculations?** The geometry review and round 4 both matched 301 of 302 coordinate queries, yet their scores differed by a full point. The queries cover only part of the task, and the selection policy used earlier submission scores. To measure generalization, the next experiment would hold out entire documents and compare single-question prompts, same-table batches, and high-resolution crops under controlled conditions. [Experiment plan, in Chinese](docs/OPTIMIZATION.md)
+**How reliable is agreement with the calculations?** The geometry review and round 4 both matched 301 of 302 coordinate queries, yet their scores differed by a full point. The queries cover only part of the task, and the selection policy used earlier submission scores. To measure generalization, the next experiment would hold out entire documents and compare single-question prompts, same-table batches, and high-resolution crops under controlled conditions. [Batch size experiment](docs/OPTIMIZATION.en.md#experiment-a-how-many-questions-per-request)
 
 ## Testing and reproduction
 
@@ -100,7 +102,7 @@ python -m tableqa scan --raw ../competition-data/raw
 python -m tableqa infer --raw ../competition-data/raw --ids 1,63,549,616,908
 ```
 
-By default, `infer` writes request previews to `runs/experiment/previews/`. For local OCR, install `".[vision,ocr]"` and add `--ocr` to `scan`. Only use `--send` with `DASHSCOPE_API_KEY` set if you have permission to transmit the questions and images to Alibaba Cloud Model Studio. API usage may incur charges. [Inference and caching guide, in Chinese](docs/REPRODUCE.md#单题实验)
+By default, `infer` writes request previews to `runs/experiment/previews/`. For local OCR, install `".[vision,ocr]"` and add `--ocr` to `scan`. Only use `--send` with `DASHSCOPE_API_KEY` set if you have permission to transmit the questions and images to Alibaba Cloud Model Studio. API usage may incur charges. [Inference and caching guide](docs/REPRODUCE.en.md#single-question-experiments)
 
 </details>
 
