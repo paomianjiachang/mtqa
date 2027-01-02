@@ -17,7 +17,8 @@ DIAGRAMS = {
     "docs/figures/scores.en.svg": "21eb8cce17ca57f503bd930646bb2d465833df50cde723c49bb91c15e8ad099a",
 }
 ALLOW = re.compile(
-    r"(?:\.gitignore|\.gitattributes|README(?:\.en)?\.md|requirements\.txt|pyproject\.toml|"
+    r"(?:\.gitignore|\.gitattributes|LICENSE|(?:README|CONTRIBUTING|CHANGELOG)(?:\.en)?\.md|"
+    r"requirements\.txt|pyproject\.toml|"
     r"\.github/workflows/[\w-]+\.ya?ml|docs/[\w-]+\.md|"
     r"docs/(?:OPTIMIZATION|REPRODUCE|RETROSPECTIVE)\.en\.md|"
     r"(?:scripts|tableqa|tests)/[\w-]+\.py)"
