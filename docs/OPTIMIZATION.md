@@ -1,6 +1,8 @@
 # 下一轮实验设计
 
-[项目首页](../README.md) · [比赛复盘](RETROSPECTIVE.md)
+**简体中文** · [English](OPTIMIZATION.en.md)
+
+[项目首页](../README.md) · [比赛复盘](RETROSPECTIVE.md) · [复现指南](REPRODUCE.md)
 
 目标是找到在新文档上也能稳定纠错的策略。以下是待验证的实验，现有回放只负责保存与复算比赛记录。
 
