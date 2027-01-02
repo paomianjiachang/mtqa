@@ -18,7 +18,9 @@ DIAGRAMS = {
 }
 ALLOW = re.compile(
     r"(?:\.gitignore|\.gitattributes|README(?:\.en)?\.md|requirements\.txt|pyproject\.toml|"
-    r"\.github/workflows/[\w-]+\.ya?ml|docs/[\w-]+\.md|(?:scripts|tableqa|tests)/[\w-]+\.py)"
+    r"\.github/workflows/[\w-]+\.ya?ml|docs/[\w-]+\.md|"
+    r"docs/(?:OPTIMIZATION|REPRODUCE|RETROSPECTIVE)\.en\.md|"
+    r"(?:scripts|tableqa|tests)/[\w-]+\.py)"
 )
 BLOCK = {
     "credential": re.compile(
